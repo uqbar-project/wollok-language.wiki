@@ -33,7 +33,7 @@ issue asociado: https://github.com/uqbar-project/wollok/issues/1822
 
 - `generateDoesNotUnderstandMessage`: falta en wollok-ts, es para mostrar un mensaje de error piola (no está este método pero hay otros con diferentes parámetros). Action item propuesto: agregar un issue en wollok-ts.
 - `checkNotNull`: falta en wollok-ts (muestra un mensaje piola cuando un parámetro es nulo, NicoS no se qué tiene en mente).
-- 
+- el método `===` en wollok-ts es nativo, en wollok-xtext se delega en el método identity()
 
 ___
 
