@@ -69,6 +69,7 @@ ___
 - `add, fold, remove, size` son nativos en wollok-ts y por defecto tiran error en wollok-xtext
 - `clear` es nativo en wollok-ts y abstracto en wollok xtext
 - `join(separator)` y `join()` son abstractos en wollok xtext y no existen en wollok-ts
+- el `forEach` no usa la variable `acc` y define una variable de iteración `e` en lugar de `elem`, lo cambiamos como está la versión de wollok-ts
 
 ___
 
