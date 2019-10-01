@@ -37,7 +37,10 @@ ___
 ## Pair
 
 - representación vieja en ambas versiones (tiene el constructor al que le pasa `x` e `y`, podemos utilizar el shortcut `1 -> 3`)
+- podemos renombrar x por key, y por value, como son `const property` se eliminan los getters
 - equals falta en wollok-ts.
+
+> TENER EN CUENTA: **no podemos sacar el constructor si el Type System no resuelve [este issue](https://github.com/uqbar-project/wollok/issues/1824)**
 
 ___
 
