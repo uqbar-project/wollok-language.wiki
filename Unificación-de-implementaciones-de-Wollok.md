@@ -1,3 +1,11 @@
+## Exceptions
+
+- EvaluationError => propia de wollok-ts, se agregó a wollok-xtext, habría que evaluar si la necesitamos para errores del intérprete
+- StackTraceElement => en wollok-ts estaba la versión vieja, se actualiza la de wollok-xtext con properties y sin métodos getters
+- MessageNotUnderstood => tenía código ¿xtend? comentado, se eliminó para la versión de Wollok Language
+
+_____
+
 ## Object
 
 el constructor de wollok-ts llama al initialize(). Deberíamos hacer en principio eso... en lugar de mágicamente llamar al initialize
@@ -28,10 +36,10 @@ ___
 
 ## Pair
 
-- representación vieja en ambas versiones
+- representación vieja en ambas versiones (tiene el constructor al que le pasa `x` e `y`, podemos utilizar el shortcut `1 -> 3`)
 - equals falta en wollok-ts.
 
-=============================================================================
+___
 
 ## object `void`
 
