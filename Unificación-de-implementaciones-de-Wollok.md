@@ -8,7 +8,9 @@ _____
 
 ## Object
 
-el constructor de wollok-ts llama al initialize(). Deberíamos hacer en principio eso... en lugar de mágicamente llamar al initialize
+el constructor de wollok-ts llama al initialize(). Deberíamos hacer en principio eso... en lugar de mágicamente llamar al initialize.
+
+En una segunda instancia queremos reemplazar `constructor()` por `initialize {}` como construcción y eliminar el initialize.
 
 ### Introspección
 - `instanceVariableFor()`
@@ -30,7 +32,8 @@ issue asociado: https://github.com/uqbar-project/wollok/issues/1822
 **propuesta**: sacar los atributos, abrir un issue para mejorar el assertion error en los tests (para que no aparezca "expected pepita but found pepita")
 
 - `generateDoesNotUnderstandMessage`: falta en wollok-ts, es para mostrar un mensaje de error piola (no está este método pero hay otros con diferentes parámetros). Action item propuesto: agregar un issue en wollok-ts.
-- `checkNotNull`: falta en wollok-ts (muestra un mensaje piola cuando un parámetro es nulo, NicoS no se qué tiene en mente). 
+- `checkNotNull`: falta en wollok-ts (muestra un mensaje piola cuando un parámetro es nulo, NicoS no se qué tiene en mente).
+- 
 
 ___
 
@@ -42,15 +45,19 @@ ___
 
 > TENER EN CUENTA: **no podemos sacar el constructor si el Type System no resuelve [este issue](https://github.com/uqbar-project/wollok/issues/1824)**
 
+### Action Items
+
+- issue asociado: https://github.com/uqbar-project/wollok/issues/1825 para reemplazar x/y por key/value
+
 ___
 
 ## object `void`
 
 - no está implementado en wollok-ts
 
-=============================================================================
+___
 
-## COLLECTION
+## Collection
 
 - `initialize` no está implementado en wollok-ts
 - `maxIfEmpty` => cómo funciona? si no hace el apply
