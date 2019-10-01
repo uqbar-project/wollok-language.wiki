@@ -59,7 +59,7 @@ ___
 
 ## Collection
 
-- `initialize` no está implementado en wollok-ts
+- `initialize` está implementado como nativo en wollok-ts, no existe en wollok-xtext
 - `maxIfEmpty` => cómo funciona? si no hace el apply
 - method `toStringPrefix()`  => está en wollok-ts, desapareció en wollok-xtext
 - method `toStringSuffix()`  => está en wollok-ts, desapareció en wollok-xtext
@@ -69,9 +69,10 @@ ___
 - `add, fold, remove, size` son nativos en wollok-ts y por defecto tiran error en wollok-xtext
 - `clear` es nativo en wollok-ts y abstracto en wollok xtext
 - `join(separator)` y `join()` son abstractos en wollok xtext y no existen en wollok-ts
-=============================================================================
 
-## SET
+___
+
+## Set
 
 - `constructor(elements...)` existe en wollok-ts, no existe en wollok xtext (eliminado por los constructores). Sería bueno volarlo.
 - `toString` implementado en wollok-xtext, no existe en wollok-ts
@@ -81,9 +82,14 @@ ___
 - `fold, filter, max, findOrElse, remove, size, clear, contains, equals` en wollok-ts se hereda de Collection, en wollok-xtext es nativo por cuestiones de performance
 - `add, join, join(separator), ==` en wollok-ts está implementado en wollok (delega en equals), en wollok-xtext es nativo por cuestiones de performance
 
-=============================================================================
+### Action items:
 
-## LIST
+- ver si hay que cargar issue en wollok-ts | hacer pruebas con Sets que contengan muchos elementos (más de 1000)
+
+___
+
+
+## List
 
 - `constructor(elements...)` existe en wollok-ts, no existe en wollok xtext (eliminado por los constructores). Sería bueno volarlo.
 - `toStringPrefix` y `toStringSuffix` existen en wollok-ts pero fueron eliminados en wollok-xtext
@@ -96,15 +102,19 @@ ___
 - `add, filter, contains, max, fold, findOrElse, remove, size, clear, withoutDuplicates` son métodos nativos en wollok-xtext, por cuestiones de performance. wollok-ts tiene implementado por herencia
 - `==`, `equals` existen en wollok-xtext como métodos nativos, no están en el Set de wollok-ts (se heredan de Collection)
 
-=============================================================================
+___
 
-## DICTIONARY
+## Dictionary
 
 - La implementación en wollok-ts usa un atributo `entries` local a Wollok. Quizás deberíamos migrar a esa versión.
 
-=============================================================================
+### Action items:
 
-## NUMBER
+- issue generado: https://github.com/uqbar-project/wollok/issues/1826
+
+___
+
+## Number
 
 - `simplifiedToSmartString`, `internalToSmartString` molesta otra vez con definiciones en wollok-xtext, en wollok-ts no existen
 - `coerceToInteger`, `coerceToPositiveInteger` son polémicos. Habría que ver si los podemos volar de wollok-xtext, no existen en wollok-ts (fuerzan que un número sea positivo o entero, y si no tiran error, son para el get de list, por ejemplo)
