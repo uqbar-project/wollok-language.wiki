@@ -7,22 +7,21 @@ el constructor de wollok-ts llama al initialize(). Deberíamos hacer en principi
 - `instanceVariables()`
 - `resolve()`
 
-### Action Items
+#### Action Items
 - issue asociado: https://github.com/uqbar-project/wollok/issues/378
 - **propuesta**: crear una clase ObjectMirror que reciba un objeto y al que le pueda invocar esos tres mensajes. Eliminarlos de la implementación de `lang.wlk`
 
-### Diagrama dinámico
-- `shortDescription()`       ==> ver si podemos evitarlo en el diagrama dinámico
-
-- `toString()`                => simplificarlo?
-- `toSmartString()`           => volarlo?
-- `simplifiedToSmartString()` => volarlo?
-- `internalToSmartString()`   => volarlo?
+### toString
+- `shortDescription()`        ==> ver si podemos evitarlo en el diagrama dinámico
+- `toString()`                ==> simplificarlo?
+- `toSmartString()`           ==> volarlo?
+- `simplifiedToSmartString()` ==> volarlo?
+- `internalToSmartString()`   ==> volarlo?
 
 issue asociado: https://github.com/uqbar-project/wollok/issues/1822
 **propuesta**: sacar los atributos, abrir un issue para mejorar el assertion error en los tests (para que no aparezca "expected pepita but found pepita")
 
-- `generateDoesNotUnderstandMessage`: falta en wollok-ts, es para mostrar un mensaje de error piola (no está este método pero hay otros con diferentes parámetros). 
+- `generateDoesNotUnderstandMessage`: falta en wollok-ts, es para mostrar un mensaje de error piola (no está este método pero hay otros con diferentes parámetros). Action item propuesto: agregar un issue en wollok-ts.
 - `checkNotNull`: falta en wollok-ts (muestra un mensaje piola cuando un parámetro es nulo, NicoS no se qué tiene en mente). 
 
 ___
