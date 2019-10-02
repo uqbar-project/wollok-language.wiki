@@ -63,13 +63,15 @@ ___
 - `maxIfEmpty` => cómo funciona? si no hace el apply
 - method `toStringPrefix()`  => está en wollok-ts, desapareció en wollok-xtext
 - method `toStringSuffix()`  => está en wollok-ts, desapareció en wollok-xtext
-- `asSet` es un método abstracto en wollok-ts, tiene una implementación en wollok-xtext
+- `asSet` es un método abstracto en wollok-ts, tiene una implementación en wollok-xtext (y devuelve una **nueva** copia del set)
+- `findOrElse` es nativo en wollok-xtext y está implementado en Wollok en wollok-ts
 - `copyWithout` => falta en wollok-ts
 - `copyWith` => falta en wollok-ts
-- `add, fold, remove, size` son nativos en wollok-ts y por defecto tiran error en wollok-xtext
+- `anyOne, add, fold, remove, size` son nativos en wollok-ts y por defecto tiran error en wollok-xtext
 - `clear` es nativo en wollok-ts y abstracto en wollok xtext
 - `join(separator)` y `join()` son abstractos en wollok xtext y no existen en wollok-ts
 - el `forEach` no usa la variable `acc` y define una variable de iteración `e` en lugar de `elem`, lo cambiamos como está la versión de wollok-ts
+- en general **cambié todas las variables e, acc, x, por nombre más representativos**, me parece importante ser consistente y emprolijar un poco las implementaciones, sobre todo si están expuestas tanto a alumnos como a otros docentes
 
 ___
 
