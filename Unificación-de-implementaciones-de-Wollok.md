@@ -108,9 +108,8 @@ ___
 - `subList(start, end)` tiene en wollok-xtext una versión que soluciona un bug, pisaremos la versión de wollok-ts
 - `sortBy` tiene una implementación en Wollok para wollok-ts, en wollok-xtext es nativa por cuestiones de performance
 - `join` y `join(separator)` están implementados en wollok-ts, en wollok-xtext son nativos por cuestiones de performance
-- `reverse` no existe en wollok-ts, implementación local
 - `add, filter, contains, max, fold, findOrElse, remove, size, clear, withoutDuplicates` son métodos nativos en wollok-xtext, por cuestiones de performance. wollok-ts tiene implementado por herencia
-- `==`, `equals` existen en wollok-xtext como métodos nativos, no están en el Set de wollok-ts (se heredan de Collection)
+- `==`, `equals` existen en wollok-xtext como métodos nativos (calculo que por un tema de performance), no están en el Set de wollok-ts (se heredan de Collection)
 
 ___
 
