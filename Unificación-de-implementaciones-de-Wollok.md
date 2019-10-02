@@ -81,7 +81,7 @@ ___
 
 ___
 
-## Set (HASTA ACA SEGUNDA PASADA)
+## Set
 
 - `constructor(elements...)` existe en wollok-ts, no existe en wollok xtext (eliminado por los constructores). Sería bueno volarlo.
 - `toString` implementado en wollok-xtext, no existe en wollok-ts
@@ -94,6 +94,7 @@ ___
 ### Action items:
 
 - ver si hay que cargar issue en wollok-ts | hacer pruebas con Sets que contengan muchos elementos (más de 1000)
+- issue generado por el toString: https://github.com/uqbar-project/wollok/issues/1800 (quizás haya que dejar los métodos prefix y suffix)
 
 ___
 
@@ -103,8 +104,8 @@ ___
 - `constructor(elements...)` existe en wollok-ts, no existe en wollok xtext (eliminado por los constructores). Sería bueno volarlo.
 - `toStringPrefix` y `toStringSuffix` existen en wollok-ts pero fueron eliminados en wollok-xtext
 - `toString()` considera elementos muy largos por performance en wollok-xtext
-- `asSet()` está implementado en Wollok en wollok-ts, en wollok-xtext hereda a Collection
-- `sublist` con un solo parámetro no existe en wollok-xtext, sí en wollok-ts. Se agregó con la mejora de preguntar si la lista está vacía.
+- `asSet()` está implementado en Wollok en wollok-ts, en wollok-xtext hereda de Collection (en definitiva son iguales)
+- `subList(start, end)` tiene en wollok-xtext una versión que soluciona un bug, pisaremos la versión de wollok-ts
 - `sortBy` tiene una implementación en Wollok para wollok-ts, en wollok-xtext es nativa por cuestiones de performance
 - `join` y `join(separator)` están implementados en wollok-ts, en wollok-xtext son nativos por cuestiones de performance
 - `reverse` no existe en wollok-ts, implementación local
