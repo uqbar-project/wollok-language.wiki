@@ -73,9 +73,15 @@ ___
 - el `forEach` no usa la variable `acc` y define una variable de iteración `e` en lugar de `elem`, lo cambiamos como está la versión de wollok-ts
 - en general **cambié todas las variables e, acc, x, por nombre más representativos**, me parece importante ser consistente y emprolijar un poco las implementaciones, sobre todo si están expuestas tanto a alumnos como a otros docentes
 
+### Action Items
+
+- issue generado por el toString: https://github.com/uqbar-project/wollok/issues/1800
+- no se qué hacer con el initialize() nativo en Wollok Xtext
+- renombrar todas las variables `e`, `x` tomando en cuenta que sean **intention revealing**
+
 ___
 
-## Set
+## Set (HASTA ACA SEGUNDA PASADA)
 
 - `constructor(elements...)` existe en wollok-ts, no existe en wollok xtext (eliminado por los constructores). Sería bueno volarlo.
 - `toString` implementado en wollok-xtext, no existe en wollok-ts
