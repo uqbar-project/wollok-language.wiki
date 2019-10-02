@@ -148,3 +148,27 @@ ___
 ### Action items
 
 - Deberíamos volar coerceToInteger() de todos los métodos posibles en la implementación de `lang.wlk`
+- issue asociado: https://github.com/uqbar-project/wollok/issues/1828
+- Revisar los métodos toString
+
+___
+
+## String
+
+- `charAt` tiene una implementación nativa en wollok-xtext, y de Wollok para wollok-ts, creo que sería piola utilizar esa y en todo caso medir la performance para ver si tarda mucho
+
+___
+
+## Boolean
+
+___
+
+## Range
+
+___
+
+## Closure
+
+___
+
+## Date
