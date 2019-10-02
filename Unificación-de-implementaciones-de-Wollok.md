@@ -127,4 +127,20 @@ ___
 
 - `simplifiedToSmartString`, `internalToSmartString` molesta otra vez con definiciones en wollok-xtext, en wollok-ts no existen
 - `coerceToInteger`, `coerceToPositiveInteger` son polémicos. Habría que ver si los podemos volar de wollok-xtext, no existen en wollok-ts (fuerzan que un número sea positivo o entero, y si no tiran error, son para el get de list, por ejemplo)
-- 
+- @nscarcella, qué son estos métodos de Number en wollok-ts?
+
+```wollok
+  method +_() = self
+  method -_() native
+```
+
+(¿son los que definen los números positivos o negativos?) Ahí vi al final que wollok-xtext tiene un método `plus()` que devuelve self
+
+- el método `div` está definido usando Wollok en wollok-ts y nativo en wollok-xtext (creo que acá compro tenerlo implementado en Wollok, no creo que haya problemas de performance)
+- `toSmartString` debería volar una vez que reorganicemos el toString() de Object
+- `>=` y `<=` son nativos en wollok-ts, lo cual es raro, en wollok-xtext están implementados en Wollok y me parece que está bien así
+- la implementación de `even` de wollok-xtext me parece que no está bien, está forzando el valor a que sea un entero, y si me pedís "6.5.even()" eso tiene que dar false, así que copio la de wollok-ts
+- lo mismo con `odd`
+- stringValue() debería desaparecer como método, parte del refactor del toString()
+- `gcd` tiene una implementación nativa en wollok-ts, pero es recursiva, algo que preferiría evitar, la versión que quedaría sería una nativa en wollok-xtext
+- el método `isInteger()` nativo existe en wollok-xtext y no está en wollok-ts, me parece que puede ser útil
