@@ -144,3 +144,7 @@ ___
 - stringValue() debería desaparecer como método, parte del refactor del toString()
 - `gcd` tiene una implementación nativa en wollok-ts, pero es recursiva, algo que preferiría evitar, la versión que quedaría sería una nativa en wollok-xtext
 - el método `isInteger()` nativo existe en wollok-xtext y no está en wollok-ts, me parece que puede ser útil
+
+### Action items
+
+- Deberíamos volar coerceToInteger() de todos los métodos posibles en la implementación de `lang.wlk`
