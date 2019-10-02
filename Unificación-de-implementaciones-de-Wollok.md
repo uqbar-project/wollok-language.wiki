@@ -156,6 +156,7 @@ ___
 ## String
 
 - `charAt` tiene una implementación nativa en wollok-xtext, y de Wollok para wollok-ts, creo que sería piola utilizar esa y en todo caso medir la performance para ver si tarda mucho
+- `concat` es un método piola que tiene wollok-ts y sería bueno agregarlo en wollok-xtext, el `+` en principio delega a `concat`. Un primer paso... a futuro podríamos volar el `+`
 
 ___
 
