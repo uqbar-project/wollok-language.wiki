@@ -209,6 +209,51 @@ ____
 
 # WOLLOK-LIB
 
+## console
+
+- sin cambios
+
+___
+
+## assert
+
+- falta el `equals` con un solo parámetro en wollok-ts para que tire error
+- hay que ver qué hacer con los corchetes
+
+___
+
+## Implementaciones que están en wollok-ts y no en wollok-xtext
+
+```wollok
+class BadParameterException inherits Exception {
+  constructor(_value) = super("Invalid argument: " + _value)
+}
+
+object io {
+  const eventHandlers = new Dictionary()
+  var eventQueue = []
+
+  method queueEvent(event) {
+    eventQueue.add(event)
+  }
+
+  // TODO: removeHandler
+  method addHandler(event, callback) {
+    if (!eventHandlers.containsKey(event)) eventHandlers.put(event, [])
+    eventHandlers.get(event).add(callback)
+  }
+
+  method flushEvents() {
+    const currentEvents = eventQueue.copy()
+    eventQueue = []
+    currentEvents.forEach{ event =>
+      eventHandlers.getOrElse(event, { [] }).forEach{ callback => callback.apply() }
+    }
+  }
+}
+```
+
+___
 
 # Otros issues de unificación del lenguaje
 
