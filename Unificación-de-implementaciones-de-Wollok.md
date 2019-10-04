@@ -8,9 +8,24 @@ _____
 
 ## Object
 
-el constructor de wollok-ts llama al initialize(). Deberíamos hacer en principio eso... en lugar de mágicamente llamar al initialize.
+- [ ] el constructor de wollok-ts llama al initialize(). Intenté definir en Object
 
-En una segunda instancia queremos reemplazar `constructor()` por `initialize {}` como construcción y eliminar el initialize.
+```wollok
+  constructor() {
+    self.initialize()
+  }
+
+  method initialize() { }
+```
+
+pero no está cableado eso. La implementación actual pregunta si existe el método initialize() en cada objeto y lo llama. A futuro eliminaremos el constructor y el método initialize, y nos quedaremos únicamente con
+
+```wollok
+initialize {
+   const energia = 100
+}
+```
+
 
 ### Introspección
 - `instanceVariableFor()`
@@ -18,6 +33,7 @@ En una segunda instancia queremos reemplazar `constructor()` por `initialize {}`
 - `resolve()`
 
 #### Action Items
+
 - issue asociado: https://github.com/uqbar-project/wollok/issues/378
 - **propuesta**: crear una clase ObjectMirror que reciba un objeto y al que le pueda invocar esos tres mensajes. Eliminarlos de la implementación de `lang.wlk`
 
