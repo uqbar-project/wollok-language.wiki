@@ -170,9 +170,16 @@ ___
 
 ## Range
 
+- Tratar de utilizar rangos decimales (hoy ambas implementaciones están truncando)
+- El range es mutable, se permite modificar el step, preferiría que no lo fuera
+- El método size de wollok-xtext contemplaría valores decimales
+- `internalToSmartString` habría que volarlo (está en wollok-xtext, no existe en wollok-ts)
+
 ___
 
 ## Closure
+
+[X] - wollok-ts necesita el método `initialize()` nativo, habría que incorporarlo en wollok-text 
 
 ___
 
