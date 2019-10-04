@@ -220,6 +220,10 @@ ___
 - falta el `equals` con un solo parámetro en wollok-ts para que tire error
 - hay que ver qué hacer con los corchetes
 
+## OtherValueException
+
+- se eliminó el constructor
+
 ___
 
 ## Implementaciones que están en wollok-ts y no en wollok-xtext
