@@ -203,6 +203,7 @@ ___
 
 - falta actualizar: `daysOfWeek()` en wollok-ts para que devuelva la lista de días de la semana (es de Wollok)
 - eliminar `shortDescription()`
+- ver qué hacemos con el `toString()` que muestra el locale, eso es difícil de replicar en wollok-ts?
 
 ____
 
