@@ -157,10 +157,14 @@ ___
 
 - `charAt` tiene una implementación nativa en wollok-xtext, y de Wollok para wollok-ts, creo que sería piola utilizar esa y en todo caso medir la performance para ver si tarda mucho
 - `concat` es un método piola que tiene wollok-ts y sería bueno agregarlo en wollok-xtext, el `+` en principio delega a `concat`. Un primer paso... a futuro podríamos volar el `+`.
+- `takeLeft` y `takeRight` no existen en wollok-ts, se agregaron en la versión nueva de Wollok Hypatia (usan coercePositiveInteger)
 
 ___
 
 ## Boolean
+
+- `or`, `and`, `negate` no están definidos en wollok-ts, en wollok-xtext están definidos como native, lo que me llama la atención porque podría delegar en el `||`, `&&`, y `!`
+- hay una implementación de `!_` en wollok-ts, no se cómo se aplica @nscarcella
 
 ___
 
@@ -173,3 +177,8 @@ ___
 ___
 
 ## Date
+
+
+# Otros issues de unificación del lenguaje
+
+- [Eliminar operadores ++, --, +=, -=](https://github.com/uqbar-project/wollok/issues/1829)
