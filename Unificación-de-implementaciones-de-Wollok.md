@@ -179,7 +179,7 @@ ___
 
 ## Closure
 
-[X] - wollok-ts necesita el método `initialize()` nativo, habría que incorporarlo en wollok-text 
+- [X] wollok-ts necesita el método `initialize()` nativo, habría que incorporarlo en wollok-text 
 
 ___
 
