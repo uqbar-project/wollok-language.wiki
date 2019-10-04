@@ -201,6 +201,13 @@ ___
 
 ## Date
 
+- falta actualizar: `daysOfWeek()` en wollok-ts para que devuelva la lista de días de la semana (es de Wollok)
+- eliminar `shortDescription()`
+
+____
+
+# WOLLOK-LIB
+
 
 # Otros issues de unificación del lenguaje
 
