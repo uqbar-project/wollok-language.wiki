@@ -259,6 +259,12 @@ object io {
 
 ___
 
+## Game
+
+- `hasVisual(visual)`, `allVisuals`,`schedule(milliseconds, action)`,  hay que implementarlos en wollok-ts como nativos
+
+___
+
 # Otros issues de unificación del lenguaje
 
 - [Eliminar operadores ++, --, +=, -=](https://github.com/uqbar-project/wollok/issues/1829)
