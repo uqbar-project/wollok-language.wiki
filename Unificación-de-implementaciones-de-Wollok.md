@@ -262,6 +262,7 @@ ___
 ## Game
 
 - `hasVisual(visual)`, `allVisuals`,`schedule(milliseconds, action)`,  hay que implementarlos en wollok-ts como nativos
+- el objeto keyboard tiene una implementación diferente: `num(n)`, `method a() = new Key(keyCodes = [29])` en wollok-xtext -> `method a() = new Key(keyCodes = ["KeyA"])` en wollok-ts. Me parece que la opción actual (la de wollok-xtext) es la que habría que mantener, "KeyA" no parece algo mucho mejor, a lo sumo podríamos crear constantes que referencien a los valores de los caracteres ASCII, pero es un laburo grande que los alumnos no van a ver.
 
 ___
 
