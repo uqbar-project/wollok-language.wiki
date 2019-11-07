@@ -10,4 +10,15 @@ This are the recommended coding standards & conventions
 
 # Wollok files
 
-- Use 2 spaces for indent, no tabs
+- use 2 spaces for indent, no tabs
+- define always good and intention-revealing names, no `p`, no `x` please!
+- declarative sentences preferred, eg. `fold` instead of `forEach`, `any` instead of `count + lenth > 0`
+
+# Sanity Tests
+
+- we have a folder hierarchy, so you should add your in the corresponding location. If you have questions, you can send a mail in wollok-dev@googlegroups.com
+- if you are adding a new file, take your time, and explain
+  - **the scenario**: which features do the classes/objects have. Avoid complex scenarios, split them into several files to ease maintainability.
+  - **tests**, where they begin
+- whenever possible, avoid several asserts in the same test
+- also here, define always good and intention-revealing names, no `p`, no `x` please!
