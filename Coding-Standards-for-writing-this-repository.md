@@ -17,7 +17,7 @@ This are the recommended coding standards & conventions
 
 # Sanity Tests
 
-- we have a folder hierarchy, so you should add your in the corresponding location. If you have questions, you can send a mail in wollok-dev@googlegroups.com
+- we have a folder hierarchy, so you should add your in the corresponding location. If you have questions, you can subscribe to wollok-dev@googlegroups.com and send e-mails.
 - if you are adding a new file, take your time, and explain
   - **the scenario**: which features do the classes/objects have. Avoid complex scenarios, split them into several files to ease maintainability.
   - **tests**, where they begin
