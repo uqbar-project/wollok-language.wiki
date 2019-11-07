@@ -13,6 +13,7 @@ This are the recommended coding standards & conventions
 - use 2 spaces for indent, no tabs
 - define always good and intention-revealing names, no `p`, no `x` please!
 - declarative sentences preferred, eg. `fold` instead of `forEach`, `any` instead of `count + lenth > 0`
+- value objects should be considered immutable
 
 # Sanity Tests
 
