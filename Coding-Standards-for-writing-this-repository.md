@@ -8,10 +8,15 @@ This are the recommended coding standards & conventions
   - [TabNine Autocompleter](https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode)
   - [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 
+# General consideration
+
+- we use english as primary language, although in issues you can express yourself in spanish if you feel more comfortable
+- define always good and intention-revealing names, no `p`, no `x` please!
+
+
 # Wollok files
 
 - use 2 spaces for indent, no tabs
-- define always good and intention-revealing names, no `p`, no `x` please!
 - declarative sentences preferred, eg. `fold` instead of `forEach`, `any` instead of `count + lenth > 0`
 - value objects should be considered immutable
 
@@ -22,4 +27,4 @@ This are the recommended coding standards & conventions
   - **the scenario**: which features do the classes/objects have. Avoid complex scenarios, split them into several files to ease maintainability.
   - **tests**, where they begin
 - whenever possible, avoid several asserts in the same test
-- also here, define always good and intention-revealing names, no `p`, no `x` please!
+
