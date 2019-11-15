@@ -22,13 +22,20 @@ This are the recommended coding standards & conventions
 
 ### Before opening a PR
 
-It could be useful to verify the code and run the sanity tests with wollok-cli:
+It could be useful to verify the code and run the sanity tests with wollok-cli. Recommended installation:
+
+- having wollok xtext implementation. Lets say root folder is `wollok`
+- child `wollok` folder should point to this github repository, for example: `wollok-language`
+- run the following script in `wollok-language` folder
 
 ```
-rm -rf .history/ && cd src && wollok build && cd .. && WOLLOK_DEV_ROOT=../wollok wollok test -dontValidate
+./validateWollokXtext.sh
 ```
 
-> **Pending**: add a wollok build script in wollok-cli
+This will check
+
+- .wlk core libraries (with Xtext validations)
+- and sanity tests (omitting validation process, running only Wollok interpreter)
 
 ## Sanity Tests
 
