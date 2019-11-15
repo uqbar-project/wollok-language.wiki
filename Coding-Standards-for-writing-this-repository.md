@@ -17,7 +17,7 @@ This are the recommended coding standards & conventions
 ## Wollok files
 
 - use 2 spaces for indent, no tabs
-- declarative sentences preferred, eg. `fold` instead of `forEach`, `any` instead of `count + lenth > 0`
+- declarative sentences preferred, eg. `fold` instead of `forEach`, `any` instead of `count + length > 0`
 - value objects should be considered immutable
 
 ### Before opening a PR
