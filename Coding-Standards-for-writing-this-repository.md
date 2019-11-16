@@ -1,5 +1,5 @@
 
-This are the recommended coding standards & conventions
+These are the recommended coding standards & conventions
 
 ## IDE
 
