@@ -5,8 +5,9 @@ These are the recommended coding standards & conventions
 
 - [Visual Studio Code](https://code.visualstudio.com/), with this plugins
   - [Wollok Highlight](https://marketplace.visualstudio.com/items?itemName=uqbar.wollok-highlight)
-  - [TabNine Autocompleter](https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode)
   - [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+  - [:Emojisense:](https://marketplace.visualstudio.com/items?itemName=bierner.emojisense)
+  - [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 
 ## General consideration
 
@@ -22,22 +23,7 @@ These are the recommended coding standards & conventions
 
 ### Before opening a PR
 
-It could be useful to verify the code and run the sanity tests with wollok-cli. Recommended way of making changes:
-
-- having wollok xtext implementation. Lets say root folder is `wollok`
-- alter a Wollok core library file (`lang.wlk`, `lib.wlk` or any other)
-- go to Eclipse Wollok Xtext and refresh `org.uqbar.project.wollok.lib` folder. This will update the .jars files
-- child `wollok` folder should point to this github repository, for example: `wollok-language`
-- run the following script in `wollok-language` folder
-
-```
-./validateWollokXtext.sh
-```
-
-This will check
-
-- .wlk core libraries (with Xtext validations)
-- and sanity tests (omitting validation process, running only Wollok interpreter)
+It could be useful to verify the code in Wollok-TS implementation and run the sanity tests.
 
 Changes could break any Wollok implementation, but at least you are sure which are the next steps.
 
