@@ -29,7 +29,7 @@ Changes could break any Wollok implementation, but at least you are sure which a
 
 ## Sanity Tests
 
-- we have a folder hierarchy, so you should add your in the corresponding location. If you have questions, you can subscribe to wollok-dev@googlegroups.com and send e-mails.
+- we have a folder hierarchy, so you should add your in the corresponding location. If you have questions, please, join [Uqbar Discord channel](https://discord.gg/ZstgCPKEaa)
 - if you are adding a new file, take your time, and explain
   - **the scenario**: which features do the classes/objects have. Avoid complex scenarios, split them into several files to ease maintainability.
   - **tests**, where they begin
