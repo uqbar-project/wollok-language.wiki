@@ -35,3 +35,6 @@ Changes could break any Wollok implementation, but at least you are sure which a
   - **tests**, where they begin
 - whenever possible, avoid several asserts in the same test
 
+## Releasing
+
+Please take a look at [this page](Releasing)
