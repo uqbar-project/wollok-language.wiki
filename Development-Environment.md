@@ -3,9 +3,9 @@ These are the recommended coding standards & conventions
 
 ## IDE
 
-- [Visual Studio Code](https://code.visualstudio.com/), with this plugins
-  - [Wollok Highlight](https://marketplace.visualstudio.com/items?itemName=uqbar.wollok-highlight)
-  - [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+- [Visual Studio Code](https://code.visualstudio.com/), with this extensions
+  - [Wollok Highlight](https://marketplace.visualstudio.com/items?itemName=uqbar.wollok-highlight) 
+  - [Git Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)
   - [:Emojisense:](https://marketplace.visualstudio.com/items?itemName=bierner.emojisense)
   - [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 
